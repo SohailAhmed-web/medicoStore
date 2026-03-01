@@ -17,3 +17,6 @@ class User:
             "username": self.username,
             "password_hash": self.password_hash
         }
+    @staticmethod
+    def from_dict(data):
+        return User(data["username"], data["password_hash"])
